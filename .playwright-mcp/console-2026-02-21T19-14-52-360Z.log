@@ -1,0 +1,5 @@
+[   27395ms] [ERROR] Attestation check for Attribution Reporting on https://ara.paa-reporting-advertising.amazon failed. @ https://www.spectrum.com/mobile:0
+[   27400ms] [ERROR] Attestation check for Attribution Reporting on https://ara.paa-reporting-advertising.amazon failed. @ https://www.spectrum.com/mobile:0
+[   27887ms] [ERROR] Attestation check for Shared Storage on https://ara.paa-reporting-advertising.amazon failed. @ https://www.spectrum.com/mobile:0
+[   27889ms] [ERROR] Attestation check for Shared Storage on https://ara.paa-reporting-advertising.amazon failed. @ https://www.spectrum.com/mobile:0
+[   45509ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_TIMED_OUT @ https://pixel.advertising.com/ups/28/sync?uid=15989762568061751783542436477544327538&_origin=1&redir=true:0

@@ -1,0 +1,8 @@
+[  130085ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130085ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256-Hmac" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130320ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130320ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256-Hmac" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130568ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130568ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256-Hmac" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130773ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
+[  130774ms] [ERROR] Refused to get unsafe header "X-Digest-Sha256-Hmac" @ https://github.githubassets.com/assets/behaviors-dfb8b6902db23a9e.js:8
